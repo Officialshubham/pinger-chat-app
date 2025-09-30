@@ -15,11 +15,11 @@ jobs:
           
           # First ping - wakes the service
           curl -s -o /dev/null -w "First ping: %{http_code}\n" https://talksy-v6kw.onrender.com
-          sleep 10
+          sleep 30
           
           # Second ping - ensures it stays awake
           curl -s -o /dev/null -w "Second ping: %{http_code}\n" https://talksy-v6kw.onrender.com/
-          sleep 5
+          sleep 30
           
           # Third ping - confirms it's awake
           curl -s -o /dev/null -w "Third ping: %{http_code}\n" https://talksy-v6kw.onrender.com/
